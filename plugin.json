@@ -1,0 +1,17 @@
+{
+  "name": "xnk-demurrage-detention-container",
+  "displayName": "Quản trị thời gian lưu container (DEM/DET) và tránh phí phạt cảng",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/xnk-demurrage-detention-container",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Quản trị thời gian lưu container (DEM/DET) và tránh phí phạt cảng - Kiểm soát định mức ngày miễn phí lưu bãi tại cảng (DEM) | AI Skill Xuất nhập khẩu & Hải quan",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill xnk-demurrage-detention-container cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho xnk-demurrage-detention-container"
+  ]
+}
